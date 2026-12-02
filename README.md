@@ -46,7 +46,7 @@ Each CSV has a sibling `.json` of the same name.
 - `Hakfa_IPA`: Hakfa International Phonetic Alphabet (IPA) with Chao tone letters (bracketed per syllable)
 - `Hanzi`, `Tai-gi`, `Hakfa-exp`, `Hua-gi`, `Eng-gi`: same as tangloo
 
-KPPY conversion is **not** included in `bunji/`. For PFS ↔ KPPY ↔ IPA conversion, use [`lib/KonvertToPFS`](./lib/KonvertToPFS) (Kotlin Multiplatform, GPL-3.0).
+KPPY conversion is **not** included in `bunji/`. For PFS ↔ KPPY ↔ IPA conversion, use [`lib/KonvertToPFS`](./lib/KonvertToPFS) (Kotlin Multiplatform, Apache 2.0).
 
 ## Pha̍k-fa-sṳ (PFS) Roman Orthography & IPA
 
