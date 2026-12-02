@@ -138,7 +138,7 @@ The `_reposition_syllable()` function in `script/scraper.py` defensively restore
 | `Hua-gi` | 華語解說 |
 | `Eng-gi` | 英語解說 |
 
-KPPY columns are intentionally omitted from `bunji/`. For PFS ↔ KPPY ↔ IPA conversion, use `lib/KonvertToPFS` (Kotlin Multiplatform, GPL-3.0). The Python scraper reimplements a subset of FHL→PFS+IPA inline; cross-check against the lib when changing tone/conversion logic.
+KPPY columns are intentionally omitted from `bunji/`. For PFS ↔ KPPY ↔ IPA conversion, use `lib/KonvertToPFS` (Kotlin Multiplatform, Apache 2.0). The Python scraper reimplements a subset of FHL→PFS+IPA inline; cross-check against the lib when changing tone/conversion logic.
 
 ## License
 
